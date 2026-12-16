@@ -1,7 +1,8 @@
 {
   "name": "NEET PG Revision Hub",
   "short_name": "NEET PG Hub",
-  "description": "Offline-first PDF Study, Annotation and Revision App for NEET PG",
+  "description": "Offline-first PDF Study, Annotation & Revision App for NEET PG",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -11,16 +12,9 @@
   "icons": [
     {
       "src": "./icon.svg",
-      "sizes": "192x192",
+      "sizes": "192x192 512x512",
       "type": "image/svg+xml",
       "purpose": "any"
-    },
-    {
-      "src": "./icon.svg",
-      "sizes": "512x512",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
     }
   ]
 }
-```
